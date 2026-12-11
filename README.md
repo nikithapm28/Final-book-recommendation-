@@ -1,4 +1,4 @@
-# Book Recommender (CS 210)
+# Book Recommender 
 
 A backend book recommendation pipeline that combines four book and review datasets into a 3NF SQLite database and ranks unread book matches from natural-language prompts. It uses BM25 keyword retrieval for candidate generation followed by an XGBoost reranker trained on text similarity, genre overlap, and rating signals.
 
